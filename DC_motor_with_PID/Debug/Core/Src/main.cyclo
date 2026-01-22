@@ -1,0 +1,14 @@
+../Core/Src/main.c:105:5:main	1
+../Core/Src/main.c:164:6:SystemClock_Config	3
+../Core/Src/main.c:210:13:MX_TIM2_Init	6
+../Core/Src/main.c:269:13:MX_TIM4_Init	3
+../Core/Src/main.c:318:13:MX_TIM6_Init	3
+../Core/Src/main.c:356:13:MX_GPIO_Init	1
+../Core/Src/main.c:392:7:Calculate_Angle	3
+../Core/Src/main.c:405:6:Set_Target_Angle	1
+../Core/Src/main.c:415:6:Update_Position_PID	10
+../Core/Src/main.c:474:6:Motor_Forward	1
+../Core/Src/main.c:481:6:Motor_Reverse	1
+../Core/Src/main.c:488:6:Motor_Brake	1
+../Core/Src/main.c:496:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:509:6:Error_Handler	1
